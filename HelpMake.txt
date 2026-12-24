@@ -1,0 +1,12 @@
+
+# HelpMake Configuration
+# hm -b --config foo         Build config 'foo'
+# hm -b --test               Build all configs markded 'Test: true'
+
+Config: test {
+    Test: true
+    Run: true
+    Output: test
+    InputFiles: test/test.cpp
+    Includes: include
+}
